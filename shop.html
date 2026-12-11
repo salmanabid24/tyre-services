@@ -1,0 +1,306 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse TyrePro's tyre shop. Quality tyres for performance, comfort, and safety. Find the right tyres for your vehicle.">
+  <title>Tyre Shop | TyrePro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container nav-bar">
+      <a class="logo" href="index.html" aria-label="TyrePro home">
+        <svg class="logo-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <circle cx="32" cy="32" r="22" stroke="currentColor" stroke-width="4"/>
+          <circle cx="32" cy="32" r="9" stroke="currentColor" stroke-width="3"/>
+          <circle cx="32" cy="32" r="3" fill="currentColor"/>
+          <path d="M32 10v10M32 44v10M10 32h10M44 32h10M16.5 16.5l7 7M40.5 40.5l7 7M47.5 16.5l-7 7M23.5 40.5l-7 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text">Tyre<span>Pro</span></span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="shop.html" class="active">Tyre Shop</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a class="btn btn-primary" href="booking.html">Book a Service</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="page-hero-bg">
+      <img src="images/tyres-stack.jpg" alt="Stack of premium tyres in a workshop">
+      <div class="page-hero-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="page-hero-content">
+        <p class="section-label">Find Your Fit</p>
+        <h1>Tyre <span class="accent">Shop</span></h1>
+        <p>Quality tyres for every vehicle and driving style. Browse our selection and book a fitting with TyrePro.</p>
+        <div class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="sep">/</span>
+          <span class="current">Tyre Shop</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="shop-toolbar">
+        <div>
+          <p class="section-label">Our Selection</p>
+          <h2 class="section-title" style="margin-bottom:8px;">Premium <span class="accent">Tyres</span></h2>
+          <p>Explore popular options. Contact us for availability and exact sizing for your vehicle.</p>
+        </div>
+      </div>
+
+      <div class="filter-tabs" id="shop-filters" aria-label="Tyre categories">
+        <button class="filter-tab active" data-filter="all" type="button">All Tyres</button>
+        <button class="filter-tab" data-filter="performance" type="button">Performance</button>
+        <button class="filter-tab" data-filter="suv" type="button">SUV / 4x4</button>
+        <button class="filter-tab" data-filter="touring" type="button">Touring</button>
+      </div>
+
+      <div class="grid shop-grid mt-32" id="shop-grid">
+        <!-- Product 1 -->
+        <article class="product-card reveal" data-category="performance">
+          <div class="product-media">
+            <img src="images/sports-wheel.jpg" alt="Performance tyre on a sports alloy wheel" loading="lazy">
+            <span class="product-tag">Performance</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Performance</p>
+            <h3>UltraGrip Sport</h3>
+            <p class="product-meta">Size: 225/45 R17 &bull; High grip &bull; Precision handling</p>
+            <div class="product-bottom">
+              <p class="price">Â£129 <span>/ tyre</span></p>
+              <a class="btn btn-outline-dark btn-sm" href="booking.html?service=Tyre%20Replacement">Book Fit</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product-card reveal reveal-delay-1" data-category="touring">
+          <div class="product-media">
+            <img src="images/tyre-closeup.jpg" alt="Touring tyre close-up showing tread pattern" loading="lazy">
+            <span class="product-tag">Best Seller</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Touring</p>
+            <h3>ComfortDrive Touring</h3>
+            <p class="product-meta">Size: 205/55 R16 &bull; Quiet ride &bull; Long-lasting tread</p>
+            <div class="product-bottom">
+              <p class="price">Â£89 <span>/ tyre</span></p>
+              <a class="btn btn-outline-dark btn-sm" href="booking.html?service=Tyre%20Replacement">Book Fit</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="product-card reveal reveal-delay-2" data-category="suv">
+          <div class="product-media">
+            <img src="images/wheel-detail.jpg" alt="SUV wheel and all-terrain tyre" loading="lazy">
+            <span class="product-tag">SUV</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">SUV / 4x4</p>
+            <h3>AllTerrain A/T</h3>
+            <p class="product-meta">Size: 265/65 R17 &bull; Durable &bull; On/off-road grip</p>
+            <div class="product-bottom">
+              <p class="price">Â£149 <span>/ tyre</span></p>
+              <a class="btn btn-outline-dark btn-sm" href="booking.html?service=Tyre%20Replacement">Book Fit</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 4 -->
+        <article class="product-card reveal reveal-delay-3" data-category="performance">
+          <div class="product-media">
+            <img src="images/car-showroom.jpg" alt="Premium performance car in showroom" loading="lazy">
+            <span class="product-tag">Premium</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Performance</p>
+            <h3>MaxPerformance Pro</h3>
+            <p class="product-meta">Size: 245/40 R18 &bull; Sport handling &bull; Wet grip</p>
+            <div class="product-bottom">
+              <p class="price">Â£159 <span>/ tyre</span></p>
+              <a class="btn btn-outline-dark btn-sm" href="booking.html?service=Tyre%20Replacement">Book Fit</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 5 -->
+        <article class="product-card reveal" data-category="touring">
+          <div class="product-media">
+            <img src="images/tyres-stack.jpg" alt="Selection of touring tyres in stock" loading="lazy">
+            <span class="product-tag">Value</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Touring</p>
+            <h3>CityDrive Eco</h3>
+            <p class="product-meta">Size: 195/65 R15 &bull; Fuel efficient &bull; Reliable daily use</p>
+            <div class="product-bottom">
+              <p class="price">Â£69 <span>/ tyre</span></p>
+              <a class="btn btn-outline-dark btn-sm" href="booking.html?service=Tyre%20Replacement">Book Fit</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 6 -->
+        <article class="product-card reveal reveal-delay-1" data-category="suv">
+          <div class="product-media">
+            <img src="images/luxury-car.jpg" alt="Luxury SUV with premium tyres" loading="lazy">
+            <span class="product-tag">SUV</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">SUV / 4x4</p>
+            <h3>RoadMaster SUV</h3>
+            <p class="product-meta">Size: 235/60 R18 &bull; Comfort &bull; Stable highway ride</p>
+            <div class="product-bottom">
+              <p class="price">Â£139 <span>/ tyre</span></p>
+              <a class="btn btn-outline-dark btn-sm" href="booking.html?service=Tyre%20Replacement">Book Fit</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 7 -->
+        <article class="product-card reveal reveal-delay-2" data-category="performance">
+          <div class="product-media">
+            <img src="images/sports-car.jpg" alt="Sports car with high-performance wheels" loading="lazy">
+            <span class="product-tag">Sport</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Performance</p>
+            <h3>StreetSport X</h3>
+            <p class="product-meta">Size: 225/40 R18 &bull; Responsive &bull; Confident cornering</p>
+            <div class="product-bottom">
+              <p class="price">Â£119 <span>/ tyre</span></p>
+              <a class="btn btn-outline-dark btn-sm" href="booking.html?service=Tyre%20Replacement">Book Fit</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 8 -->
+        <article class="product-card reveal reveal-delay-3" data-category="touring">
+          <div class="product-media">
+            <img src="images/tyre-replacement.jpg" alt="Technician fitting a new touring tyre" loading="lazy">
+            <span class="product-tag">Popular</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Touring</p>
+            <h3>AllSeason Comfort</h3>
+            <p class="product-meta">Size: 215/55 R17 &bull; Year-round grip &bull; Smooth ride</p>
+            <div class="product-bottom">
+              <p class="price">Â£99 <span>/ tyre</span></p>
+              <a class="btn btn-outline-dark btn-sm" href="booking.html?service=Tyre%20Replacement">Book Fit</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="form-note mt-32 center">* Prices shown are indicative. Final price depends on tyre size, brand availability, and fitting requirements. <a href="contact.html" class="text-accent">Contact us</a> for a precise quote.</p>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="cta-banner-bg">
+      <img src="images/garage-service.jpg" alt="Tyre workshop" loading="lazy">
+      <div class="cta-banner-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="cta-banner-inner">
+        <div class="cta-banner-content reveal">
+          <p class="section-label">Not Sure Which Tyre?</p>
+          <h2 class="section-title">Weâ€™ll Help You <span class="accent">Choose the Right One</span></h2>
+          <p>Tell us your vehicle and driving needs â€” our team will recommend the perfect tyres and get them fitted professionally.</p>
+        </div>
+        <div class="cta-actions reveal">
+          <a class="btn btn-primary" href="booking.html">Book a Service</a>
+          <a class="btn btn-outline" href="contact.html">Get Advice</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html" aria-label="TyrePro home">
+            <svg class="logo-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <circle cx="32" cy="32" r="22" stroke="currentColor" stroke-width="4"/>
+              <circle cx="32" cy="32" r="9" stroke="currentColor" stroke-width="3"/>
+              <circle cx="32" cy="32" r="3" fill="currentColor"/>
+              <path d="M32 10v10M32 44v10M10 32h10M44 32h10M16.5 16.5l7 7M40.5 40.5l7 7M47.5 16.5l-7 7M23.5 40.5l-7 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+            <span class="logo-text">Tyre<span>Pro</span></span>
+          </a>
+          <p>Premium tyre and wheel services built on trust, quality, and expert care. Keeping you safe on every journey.</p>
+          <div class="social-links">
+            <a class="social-link" href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 10-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46H15.2c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0022 12z"/></svg></a>
+            <a class="social-link" href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm0 2h10c1.66 0 3 1.34 3 3v10c0 1.66-1.34 3-3 3H7c-1.66 0-3-1.34-3-3V7c0-1.66 1.34-3 3-3zm11 1.5a1 1 0 100 2 1 1 0 000-2zM12 7a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6z"/></svg></a>
+            <a class="social-link" href="https://x.com/" aria-label="X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="shop.html">Tyre Shop</a></li>
+            <li><a href="booking.html">Book a Service</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#tyre-replacement">Tyre Replacement</a></li>
+            <li><a href="services.html#wheel-alignment">Wheel Alignment</a></li>
+            <li><a href="services.html#wheel-balancing">Wheel Balancing</a></li>
+            <li><a href="services.html#tyre-repair">Tyre Repair</a></li>
+            <li><a href="shop.html">Tyre Shop</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul class="footer-contact">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>123 Motorway Avenue,<br>Auto District, AD 10001</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.15 12.81 19.79 19.79 0 011.08 4.16 2 2 0 013.06 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L7.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg><span><a href="tel:+15551234567">(555) 123-4567</a></span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 4h16v16H4z" fill="none" opacity="0"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg><span><a href="mailto:info@tyrepro.com">info@tyrepro.com</a></span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg><span>Mon - Sat: 8:00 AM - 6:00 PM<br>Sunday: Closed</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year"></span> TyrePro. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="contact.html">Contact</a>
+          <a href="booking.html">Book Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
